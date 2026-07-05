@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "novamira-localhost": {
+      "type": "local",
+      "command": ["npx", "-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "http://localhost:10004/wp-json/mcp/novamira",
+        "WP_API_USERNAME": "admin",
+        "WP_API_PASSWORD": "cMrgWLbWcy5IvWf6mDhLXh9X"
+      }
+    }
+  }
+}
